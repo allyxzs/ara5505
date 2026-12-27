@@ -1,0 +1,7 @@
+name: ara5505
+version: 1.0.0
+description: ARA 5505 Planner Springs & Streams water agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
